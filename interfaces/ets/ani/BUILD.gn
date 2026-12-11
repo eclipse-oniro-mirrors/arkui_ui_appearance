@@ -24,6 +24,7 @@ group("ui_appearance_ani_package") {
 
 #构建ANI库
 ohos_shared_library("ui_appearance_ani") {
+  shlib_type = "ani"
   deps = [ "$ui_appearance_services_path:ui_appearance_client" ]
 
   include_dirs = [

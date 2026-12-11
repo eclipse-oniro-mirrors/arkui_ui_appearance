@@ -26,6 +26,10 @@ ohos_shared_library("ui_appearance_kit") {
 
   deps = [ "../../../services:ui_appearance_client" ]
 
+  if (is_ohos) {
+    version_script = "//foundation/arkui/ui_appearance/build/libui_appearance_kit.map"
+  }
+
   external_deps = [
     "c_utils:utils",
     "hilog:libhilog",
