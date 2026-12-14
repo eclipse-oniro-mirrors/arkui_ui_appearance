@@ -40,4 +40,5 @@ ohos_shared_library("ui_appearance_kit") {
   subsystem_name = "arkui"
   innerapi_tags = [ "platformsdk" ]
   part_name = "ui_appearance"
+  branch_protector_ret = "pac_ret"
 }
